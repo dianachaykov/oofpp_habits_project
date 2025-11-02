@@ -1,0 +1,6 @@
+# Python Standard Library Dependencies
+# This application uses only Python 3.7+ standard library
+# No external packages required
+
+# Optional for packaging (not required to run the application)
+# setuptools>=45.0
