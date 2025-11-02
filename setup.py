@@ -11,7 +11,7 @@ try:
     setup(
         name="habit-tracker",
         version="1.0.0",
-        author="Your Name",
+        author="Diana Ceaicovschi",
         description="A command-line habit tracking application",
         long_description=long_description,
         long_description_content_type="text/markdown",
